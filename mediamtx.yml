@@ -1,0 +1,14 @@
+logLevel: info
+rtsp: no
+rtmp: yes
+hls: yes
+webrtc: yes
+api: yes
+apiAddress: :9997
+rtmpAddress: :1935
+hlsAddress: :8888
+webrtcAddress: :8889
+webrtcLocalUDPAddress: :8189
+paths:
+  all:
+    source: publisher

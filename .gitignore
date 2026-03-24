@@ -1,0 +1,22 @@
+# Binaries
+mediamtx.exe
+mediamtx
+mediamtx.zip
+ffmpeg.exe
+ffmpeg
+
+# Dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
